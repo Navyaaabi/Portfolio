@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  background: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 300px;
+  background: #242424;
+  padding: 20px;
+  text-align: center;
+}
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #f5b342;
+}
+.sidebar h2 {
+  margin: 10px 0;
+}
+.role {
+  color:#f5b342;
+  margin-bottom: 20px;
+}
+.info p {
+  text-align: left;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+.tabs {
+  display: flex;
+  gap: 15px;
+  border-bottom: 2px solid #333;
+  margin-bottom: 20px;
+}
+.tabs a {
+  text-decoration: none;
+  color: #ccc;
+  padding: 10px;
+  font-weight: bold;
+}
+.tabs a:hover,
+.tabs a.active {
+  color: rgb(120, 139, 0);
+  border-bottom: 2px solid  darkred;
+}
+
+/* Sections */
+.tab-content {
+  display: none;
+}
+.tab-content:target {
+  display: block;
+}
+#about {
+  display: block; /* Default visible */
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.card {
+  background: #333;
+  padding: 15px;
+  border-radius: 8px;
+}
+.card h3 {
+  color: #f5b342;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea, button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+button {
+  background: #f5b342;
+  color: #000;
+  font-weight: bold;
+}
+button:hover {
+  background: #d99a28;
+}
+
+
